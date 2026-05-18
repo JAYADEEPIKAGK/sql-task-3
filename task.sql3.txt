@@ -1,0 +1,19 @@
+DROP TABLE IF EXISTS contacts;
+
+CREATE TABLE contacts (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    phone TEXT,
+    email TEXT
+);
+
+INSERT INTO contacts (name, phone, email)
+VALUES ('Alice', '9876543210', 'alice@gmail.com');
+
+INSERT INTO contacts (name, phone, email)
+VALUES ('Bob', '9123456780', 'bob@gmail.com');
+
+INSERT INTO contacts (name, phone, email)
+VALUES ('Charlie', '9988776655', 'charlie@gmail.com');
+
+SELECT * FROM contacts;
